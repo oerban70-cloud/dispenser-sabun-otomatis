@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/_9wFn7ajvd4
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // DispenserSabunOtomatis — Dispenser sabun otomatis hands-free
 // (ESP32 + sensor proximity IR + relay + pompa mini submersible 5V)
 // ---------------------------------------------------------------------------
